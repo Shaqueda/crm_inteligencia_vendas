@@ -1,0 +1,9 @@
+Nome do Cliente,E-mail Contato,Zap / Celular,Valor Total R$,Situação do Pedido
+JOAO DA SILVA  ,joao@gmail.com,(11) 99999-1111,"R$ 2.500,00",Pago e Aprovado
+Maria  Oliveira,maria.oliver@uol.com.br,21 98888-2222,150.5,Aguardando Boleto
+CARLOS DUPLICADO (ANTIGO),carlos@teste.com,85999993333,100,Pendente
+Carlos Duplicado (Novo),carlos.novo@teste.com,85 99999-3333,"R$ 600,00",Finalizado OK
+Cliente Sem Telefone,email@errado.com,,5000,Pago
+Ana Formatada,ana@empresa.com,5585988884444,1.200,Comprou
+PEDRO CANCELADO,pedro@nada.com,41 97777-6666,300,Devolvido
+LUCAS DA SILVA,lucas@silva.com,11999998888,"50,00",Boleto Gerado
